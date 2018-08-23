@@ -1,0 +1,3 @@
+Due to the nature of Progressive Web Apps, a 'service-worker.js' is installed on the device to manage metadata and cache files. After loading the first time, only the cached files will be loaded and no requests to the server will be made.
+
+To update the website, **Right Click** > **Inspect** > **Application** > **Service Workers** > **Unregister**. Then refresh the page and a new service worker will be installed.
